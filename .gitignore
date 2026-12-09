@@ -1,6 +1,7 @@
 # Build trees and generated artifacts
 /build/
 /out/
+/dist/
 /cmake-build-*/
 /CMakeCache.txt
 /CMakeFiles/
@@ -14,6 +15,10 @@
 .vs/
 .cache/
 .vscode/
+/.idea/
+*.aps
+*.ipch
+*.idb
 *.suo
 *.user
 *.VC.db
@@ -21,6 +26,8 @@
 
 # Portable per-user profiles, settings and generated packages
 /config/
+*.tmp
+*.tmp-*
 *.exe
 *.dll
 *.lib
@@ -31,7 +38,14 @@
 *.tlog
 *.log
 *.zip
+*.7z
+*.rar
 
 # Explorer state
 Thumbs.db
 Desktop.ini
+
+# Local assistant instructions and keys
+/agent.md
+/.env
+/.env.local

@@ -22,8 +22,6 @@ ResScale Pro is a portable Windows x64 tool for switching resolution, refresh ra
 
 | 浅色主界面 / Light theme | 深色主界面 / Dark theme |
 | --- | --- |
-| ![浅色主界面 / Light main window](docs/screenshots/main-light.jpg) | ![深色主界面 / Dark main window](docs/screenshots/main-dark.jpg) |
+| ![浅色主界面 / Light main window](docs/screenshots/main-light.jpg) | ![深色主界面 / Dark main window](docs/screenshots/main-dark.png) |
 
 ![方案管理和全局快捷键 / Profiles and global hotkeys](docs/screenshots/profiles.jpg)
-
-Mobius © Mrx.la
