@@ -1,0 +1,4 @@
+#pragma once
+
+inline constexpr auto title = "ResScale Pro @RESCALE_VERSION_TAG@";
+inline constexpr auto windowTitle = L"ResScale Pro @RESCALE_VERSION_TAG@";

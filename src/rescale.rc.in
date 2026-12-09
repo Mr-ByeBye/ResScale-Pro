@@ -1,0 +1,35 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+#include "@CMAKE_CURRENT_SOURCE_DIR@/src/resource_ids.h"
+
+RESCALE_ICON ICON "@CMAKE_CURRENT_SOURCE_DIR@/assets/resscale.ico"
+LANG_ZH_CN RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/lang/zh-cn.ini"
+LANG_ZH_TW RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/lang/zh-tw.ini"
+LANG_EN RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/lang/en.ini"
+LANG_README RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/lang/README.md"
+THIRD_PARTY_NOTICES RCDATA "@CMAKE_CURRENT_BINARY_DIR@/third-party-notices.txt"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,@PROJECT_VERSION_TWEAK@
+ PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,@PROJECT_VERSION_TWEAK@
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Mobius"
+            VALUE "FileDescription", "ResScale Pro"
+            VALUE "LegalCopyright", "Mobius © Mrx.la"
+            VALUE "FileVersion", "@RESCALE_FILE_VERSION@"
+            VALUE "ProductName", "ResScale Pro"
+            VALUE "ProductVersion", "@RESCALE_VERSION_TAG@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
